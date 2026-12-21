@@ -33,6 +33,108 @@ The File menu beside the logo opens files, saves the selection (or everything th
 - **Heat flow and structural design (experimental):** rough estimates, no replacement for a calculation that follows a standard
 - **Many models at once:** hundreds of files can be loaded together into one scene
 
+## Examples with public models
+
+All models below are publicly available, so you can download them and try them yourself. The source of each model is listed under [Models in the examples](#models-in-the-examples). The times were measured with Tectonica 1.0.1 beta, see [Loading times](#loading-times).
+
+### Sixty5: a 343 MB architecture model
+
+![Sixty5 residential tower in Tectonica](images/sixty5.jpg)
+
+IFC2X3, 343 MB, 4,411,761 entities. **Loaded in 1.0 s**, ready 1.5 s after the program start, 1,743 MB memory at most.
+A residential tower with all walls, coverings, windows and furniture. Large single files are read in parallel and the geometry is created on all processor cores.
+
+### Huldra: a complete offshore platform (AVEVA RVM)
+
+![Huldra offshore platform from 69 RVM files in Tectonica](images/huldra.jpg)
+
+69 RVM files (200 MB) with their attribute `.txt` files, 3,720,486 entities. **Loaded in 9.3 s**, 2,944 MB memory at most.
+Structure, piping, mechanical, electrical, HVAC and safety of every area in one scene. Cylinders, elbows, dishes and snouts are built from the RVM primitives with their exact radii, and each element carries its attributes from the matching `.txt` file.
+
+### Viadotto Acerno: bridge on an alignment (IFC 4.3)
+
+![Viadotto Acerno bridge with alignment and terrain in Tectonica](images/acerno.jpg)
+
+IFC4X3, 33 MB, 253,318 entities. **Loaded in 0.6 s**.
+Deck, piers and terrain, placed along the horizontal and vertical alignment. The alignment segments are listed in the object tree and drawn as curves.
+
+### S_Office: an office floor cut open
+
+![Office floor cut open by a horizontal section plane in Tectonica](images/s-office-section.jpg)
+
+IFC2X3, 31 MB, 551,377 entities. **Loaded in 0.73 s**, ready 1.4 s after the program start, 410 MB memory at most.
+A horizontal section plane at 14.1 m opens the upper floor: desks, chairs, washrooms, the kitchen and the stair. Cut walls are hatched. The plane is dragged at its arrow or its height is typed in, and the current view is saved as an SVG or PDF drawing at a scale from 1:20 to 1:500.
+
+### ARK NUS: a school storey in plan
+
+![School building cut by a horizontal section plane in Tectonica](images/ark-nus-section.jpg)
+
+IFC2X3, 57 MB, 944,908 entities. **Loaded in 0.69 s**, ready 1.3 s after the program start, 528 MB memory at most.
+Cut through the lowest storey, the school shows its classrooms, door swings, stairs and the stepped auditorium. Section planes also go along the X or Y axis, on a clicked surface or perpendicular to an alignment, and the 2D view looks straight at the plane.
+
+### LTU A-House: 3.4 million entities in 1 s (ifcZIP)
+
+![LTU A-House university building with courtyards and terrain in Tectonica](images/ltu-a-house.jpg)
+
+ifcZIP, 35 MB (181 MB unpacked), 3,359,171 entities. **Loaded in 1.03 s**, ready 1.5 s after the program start, 997 MB memory at most.
+A university building with three courtyards, facades, roofs and the surrounding terrain, read straight from the compressed file.
+
+### Motorway bridge with plates and bearings
+
+![Motorway bridge model in Tectonica](images/bridge01.jpg)
+
+15 MB, 296,938 entities. **Loaded in 0.6 s**.
+Superstructure, abutments and road markings of a motorway bridge, with the storey structure and element names of the exporting program.
+
+### Duplex apartment: openings cut into walls
+
+![Duplex apartment with openings in Tectonica](images/duplex.jpg)
+
+IFC2X3, 2.4 MB, 38,631 entities. **Loaded in 0.70 s**.
+Doors and windows are cut into the walls with an own mesh boolean that handles faces lying in the same plane, which is the normal case for openings in walls and slabs.
+
+### Split and merge, step by step
+
+The S_Office building, split into one IFC file per storey, then the seven files loaded together and saved as one IFC file again. Project, site and building are written into every part, so each file is a complete IFC model.
+
+**1. Split per storey.** Export tab, "One file for each storey": seven files with 46 MB together (Elevator Base, Basement Level, Ground Floor, 1st to 3rd Floor, Roof Level).
+
+![Export tab with one file for each storey](images/s-office-export.jpg)
+
+**2. Each storey on its own.** The 3rd floor with its desks, meeting rooms and ceilings as its own IFC file: 185,157 entities, loaded in 0.57 s. The tree shows project, site, building and the one storey.
+
+![3rd Floor of S_Office as its own IFC file](images/s-office-floor3.jpg)
+
+**3. Load the parts together.** All seven files dropped onto the window load in 0.81 s and show the complete building again. `Ctrl+S` saves everything that is loaded as one IFC file. Project, site and building, which every part contains, are written only once.
+
+![Seven storey files of S_Office loaded together](images/s-office-7.jpg)
+
+**4. The merged file.** Loaded on its own: 47 MB, 848,784 entities, one building with seven storeys in the tree, loaded in 0.64 s. It has the same 2,854 building elements as the original model.
+
+![The merged S_Office file loaded on its own](images/s-office-merged.jpg)
+
+Other ways to split: selected objects (picked in the 3D view, in the object tree, or found by a search), one file for each class, and without the shape of IfcSite, to leave a large terrain out of the parts.
+
+### Loading times
+
+"Loaded" is the time Tectonica writes into its log for reading the file and creating all geometry. "Ready" is measured from the program start until the processor is idle with the model on the screen.
+
+| Model | Format | Size | Entities | Loaded | Ready | Peak memory |
+|---|---|--:|--:|--:|--:|--:|
+| Sixty5 architecture | IFC2X3 | 343 MB | 4,411,761 | 1.02 s | 1.5 s | 1,743 MB |
+| LTU A-House | ifcZIP | 35 MB (181 MB) | 3,359,171 | 1.03 s | 1.5 s | 997 MB |
+| Holter Tower | ifcZIP | 31 MB (177 MB) | 2,807,768 | 1.74 s | 2.7 s | 1,256 MB |
+| Huldra platform, 69 files | RVM + TXT | 200 MB | 3,720,486 | 9.26 s | 9.9 s | 2,944 MB |
+| ARK NUS school building | IFC2X3 | 57 MB | 944,908 | 0.69 s | 1.3 s | 528 MB |
+| Viadotto Acerno | IFC4X3 | 33 MB | 253,318 | 0.63 s | 1.3 s | 367 MB |
+| S_Office | IFC2X3 | 31 MB | 551,377 | 0.73 s | 1.4 s | 410 MB |
+| S_Office, 7 storey files | IFC4X3 | 46 MB | 849,258 | 0.81 s | 1.3 s | 456 MB |
+| S_Office, merged again | IFC4X3 | 47 MB | 848,784 | 0.64 s | 1.2 s | 480 MB |
+| IFC bridge model 01 | IFC | 15 MB | 296,938 | 0.61 s | 1.3 s | 306 MB |
+| Duplex apartment | IFC2X3 | 2.4 MB | 38,631 | 0.70 s | 1.5 s | 249 MB |
+
+Second run of each model, so the file comes from the disk cache. Measured on 21 December 2026 with Tectonica 1.0.1 beta on a laptop: AMD Ryzen 9 7940HS (8 cores), NVIDIA GeForce RTX 4070 Laptop GPU, Windows 11.
+
 ## File formats
 
 | Format | Read | Write |
@@ -67,6 +169,15 @@ For viewing and converting IFC models in the browser without installation, see [
 If you need a customised version, for example another file format, a check for your own rules, a connection to your systems or a version under your own name, contact us through info at ifcquery.com
 
 Questions and bug reports: [Issues](https://github.com/ifcquery/tectonica/issues).
+
+## Models in the examples
+
+- Sixty5 (SDK S1): buildingSMART International Community Sample Test Files, CC BY 4.0, mirrored by the [IFC-Bench](https://huggingface.co/datasets/sylvainHellin/ifc-bench) dataset.
+- Duplex Apartment: buildingSMART International (2020), [Community Sample Test Files](https://github.com/buildingsmart-community/Community-Sample-Test-Files), CC BY 4.0.
+- Huldra 3D model: &copy; Equinor ASA, published under the [Equinor open data licence for Huldra](https://github.com/equinor/rvmsharp/blob/master/TestSamples/Huldra/Equinor_open_data_sharing_license_-_Huldra.pdf). Equinor does not sponsor or endorse Tectonica.
+- Viadotto Acerno, Holter Tower, LTU A-House, ARK NUS school building, S_Office Integrated Design and IFC bridge model 01: public test models in the [web-ifc repository](https://github.com/ThatOpen/engine_web-ifc/tree/main/tests/ifcfiles/public).
+
+The pictures show these models as Tectonica displays them; the models were not changed. The split and merged S_Office files were made with Tectonica from the original model.
 
 ## License
 
