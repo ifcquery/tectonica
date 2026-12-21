@@ -64,7 +64,7 @@ For viewing and converting IFC models in the browser without installation, see [
 
 ## Customised versions and project work
 
-If you need a customised version, for example another file format, a check for your own rules, a connection to your systems or a version under your own name, contact us through [www.ifcquery.com](https://www.ifcquery.com).
+If you need a customised version, for example another file format, a check for your own rules, a connection to your systems or a version under your own name, contact us through info at ifcquery.com
 
 Questions and bug reports: [Issues](https://github.com/ifcquery/tectonica/issues).
 
