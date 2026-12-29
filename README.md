@@ -4,7 +4,7 @@ Tectonica is a free desktop program for building and steel models: view, check, 
 
 It is the successor of [IfcSplitAndMerge](https://github.com/ifcquery/IfcSplitAndMerge), and is built on the open source IFC library [IFC++](https://github.com/ifcquery/ifcplusplus).
 
-![GlassShards, a glass high-rise with 122,144 products, in Tectonica](images/glass-shards.jpg)
+![GlassShards, a glass high-rise with 122,144 products, cut open by a section plane in Tectonica](images/glass-shards-section.jpg)
 
 ## Our goal
 
@@ -65,9 +65,9 @@ Three shards of glass, 100 m high, on a real plot in Leipzig with its map coordi
 </p>
 <p align="center"><sub>Renderings of the model, drawn from the meshes that IFC++ creates from the file. The light, the sky and the buildings in the background are added.</sub></p>
 
-![Office floor of the glass high-rise cut open by a horizontal section plane in Tectonica](images/glass-shards-section.jpg)
+![The complete glass high-rise in Tectonica](images/glass-shards.jpg)
 
-<p align="center"><sub>The same model in Tectonica, with a section plane through an office floor</sub></p>
+<p align="center"><sub>The same model in Tectonica</sub></p>
 
 ### OfficeTower: every floor, fully equipped
 
