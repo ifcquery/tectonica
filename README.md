@@ -4,6 +4,8 @@ Tectonica is a free desktop program for building and steel models: view, check, 
 
 It is the successor of [IfcSplitAndMerge](https://github.com/ifcquery/IfcSplitAndMerge), and is built on the open source IFC library [IFC++](https://github.com/ifcquery/ifcplusplus).
 
+![GlassShards, a glass high-rise with 122,144 products, in Tectonica](images/glass-shards.jpg)
+
 ## Our goal
 
 We want Tectonica to be the best IFC tool on the market, and [IFC++](https://github.com/ifcquery/ifcplusplus) the best IFC toolkit for developers. You can help us get there.
@@ -42,6 +44,29 @@ The File menu beside the logo opens files, saves the selection (or everything th
 ## Examples with public models
 
 All models below are publicly available, so you can download them and try them yourself. The source of each model is listed under [Models in the examples](#models-in-the-examples). The times were measured with Tectonica 1.0.1 beta and 1.0.2, see [Loading times](#loading-times).
+
+The first three models are written by C++ programs with [IFC++](https://github.com/ifcquery/ifcplusplus), without any modelling program. Model and source code are free to download.
+
+### GlassShards: a glass high-rise with 122,144 products
+
+![Office floor of the glass high-rise cut open by a horizontal section plane in Tectonica](images/glass-shards-section.jpg)
+
+IFC4X3, ifcZIP, 31 MB (136 MB unpacked), 1,544,853 entities. **Loaded in 2.6 s**, 1,848 MB memory at most.
+Three shards of glass, 100 m high, on a real plot in Leipzig with its map coordinates: structure, facade, 649 rooms, and 39,335 connected ducts, pipes, trays and fittings. The section plane opens one of the office floors. A design study of our own, not a project of the city. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/GlassShards)
+
+### OfficeTower: every floor, fully equipped
+
+![Office tower cut open by a vertical section plane in Tectonica](images/office-tower-section.jpg)
+
+IFC4X3, ifcZIP, 28 MB (114 MB unpacked), 1,061,516 entities. **Loaded in 2.0 s**, 1,603 MB memory at most.
+A vertical section plane shows all storeys at once: steel frame, facade units, 987 desks, building services and the basement. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/OfficeTower)
+
+### IndustrialHall: steel to the last weld
+
+![Inside a steel hall with frames, bracing and loading docks in Tectonica](images/industrial-hall.jpg)
+
+IFC4X3, ifcZIP, 2.4 MB (13 MB unpacked), 172,502 entities. **Loaded in 0.7 s**, 391 MB memory at most.
+A distribution hall of 120 m x 72 m with 22,633 products, among them 6,438 bolts and anchors and 4,832 welds. The roof covering is hidden in the picture. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/IndustrialHall)
 
 ### Sixty5: a 343 MB architecture model
 
@@ -98,29 +123,6 @@ Superstructure, abutments and road markings of a motorway bridge, with the store
 
 IFC2X3, 2.4 MB, 38,631 entities. **Loaded in 0.70 s**.
 Doors and windows are cut into the walls with an own mesh boolean that handles faces lying in the same plane, which is the normal case for openings in walls and slabs.
-
-The next three models are written by C++ programs with [IFC++](https://github.com/ifcquery/ifcplusplus), without any modelling program. Model and source code are free to download.
-
-### GlassShards: a glass high-rise with 122,144 products
-
-![Glass high-rise of three shards in Tectonica](images/glass-shards.jpg)
-
-IFC4X3, ifcZIP, 31 MB (136 MB unpacked), 1,544,853 entities. **Loaded in 2.6 s**, 1,848 MB memory at most.
-Three shards of glass, 100 m high, on a real plot in Leipzig with its map coordinates: structure, facade, 649 rooms, and 39,335 connected ducts, pipes, trays and fittings. A design study of our own, not a project of the city. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/GlassShards)
-
-### OfficeTower: every floor, fully equipped
-
-![Office tower cut open by a vertical section plane in Tectonica](images/office-tower-section.jpg)
-
-IFC4X3, ifcZIP, 28 MB (114 MB unpacked), 1,061,516 entities. **Loaded in 2.0 s**, 1,603 MB memory at most.
-A vertical section plane shows all storeys at once: steel frame, facade units, 987 desks, building services and the basement. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/OfficeTower)
-
-### IndustrialHall: steel to the last weld
-
-![Inside a steel hall with frames, bracing and loading docks in Tectonica](images/industrial-hall.jpg)
-
-IFC4X3, ifcZIP, 2.4 MB (13 MB unpacked), 172,502 entities. **Loaded in 0.7 s**, 391 MB memory at most.
-A distribution hall of 120 m x 72 m with 22,633 products, among them 6,438 bolts and anchors and 4,832 welds. The roof covering is hidden in the picture. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/IndustrialHall)
 
 ### Split and merge, step by step
 
