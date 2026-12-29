@@ -49,24 +49,72 @@ The first three models are written by C++ programs with [IFC++](https://github.c
 
 ### GlassShards: a glass high-rise with 122,144 products
 
+IFC4X3, ifcZIP, 31 MB (136 MB unpacked), 1,544,853 entities. **Loaded in 2.6 s**, 1,848 MB memory at most.
+Three shards of glass, 100 m high, on a real plot in Leipzig with its map coordinates: structure, facade, 649 rooms, and 39,335 connected ducts, pipes, trays and fittings. A design study of our own, not a project of the city. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/GlassShards)
+
+<p align="center">
+  <a href="https://github.com/ifcquery/ifcplusplus/tree/master/examples/GlassShards"><img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/GlassShards/GlassShards.jpg" width="100%" alt="Rendering: three glass shards with sharp edges and lit floors at dusk, seen from the crossing"></a>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/GlassShards/GlassShards_court.jpg" width="49%" alt="Rendering: the crack between two shards, seen over the open river">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/GlassShards/GlassShards_office.jpg" width="49%" alt="Rendering: office floor in the sharp edge of the middle shard">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/GlassShards/GlassShards_structure.jpg" width="49%" alt="Rendering: steel frame and floors around one concrete core, on piles">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/GlassShards/GlassShards_services.jpg" width="49%" alt="Rendering: all ducts, pipes and machines">
+</p>
+<p align="center"><sub>Renderings of the model, drawn from the meshes that IFC++ creates from the file. The light, the sky and the buildings in the background are added.</sub></p>
+
 ![Office floor of the glass high-rise cut open by a horizontal section plane in Tectonica](images/glass-shards-section.jpg)
 
-IFC4X3, ifcZIP, 31 MB (136 MB unpacked), 1,544,853 entities. **Loaded in 2.6 s**, 1,848 MB memory at most.
-Three shards of glass, 100 m high, on a real plot in Leipzig with its map coordinates: structure, facade, 649 rooms, and 39,335 connected ducts, pipes, trays and fittings. The section plane opens one of the office floors. A design study of our own, not a project of the city. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/GlassShards)
+<p align="center"><sub>The same model in Tectonica, with a section plane through an office floor</sub></p>
 
 ### OfficeTower: every floor, fully equipped
 
+IFC4X3, ifcZIP, 28 MB (114 MB unpacked), 1,061,516 entities. **Loaded in 2.0 s**, 1,603 MB memory at most.
+An office tower with 78,683 products: steel frame, facade units with solar modules, 987 desks, building services, a Japanese roof garden and the plaza. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/OfficeTower)
+
+<p align="center">
+  <a href="https://github.com/ifcquery/ifcplusplus/tree/master/examples/OfficeTower"><img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower.jpg" width="100%" alt="Rendering: corner of the office tower with its lobby at dusk"></a>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower_garden.jpg" width="100%" alt="Rendering: roof garden in Japanese style at dusk">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower_office.jpg" width="49%" alt="Rendering: office floor with work places and meeting room">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower_lobby.jpg" width="49%" alt="Rendering: lobby with reception and main stair">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower_structure.jpg" width="49%" alt="Rendering: steel frame at the corner that hangs on diagonals">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/OfficeTower/OfficeTower_services.jpg" width="49%" alt="Rendering: ducts, pipes and cable trays above the ceiling">
+</p>
+<p align="center"><sub>Renderings of the model, drawn from the meshes that IFC++ creates from the file. The light, the sky and the buildings in the background are added.</sub></p>
+
 ![Office tower cut open by a vertical section plane in Tectonica](images/office-tower-section.jpg)
 
-IFC4X3, ifcZIP, 28 MB (114 MB unpacked), 1,061,516 entities. **Loaded in 2.0 s**, 1,603 MB memory at most.
-A vertical section plane shows all storeys at once: steel frame, facade units, 987 desks, building services and the basement. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/OfficeTower)
+<p align="center"><sub>The same model in Tectonica, with a vertical section plane</sub></p>
 
 ### IndustrialHall: steel to the last weld
 
+IFC4X3, ifcZIP, 2.4 MB (13 MB unpacked), 172,502 entities. **Loaded in 0.7 s**, 391 MB memory at most.
+A distribution hall of 120 m x 72 m with 22,633 products, among them 6,438 bolts and anchors and 4,832 welds. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/IndustrialHall)
+
+<p align="center">
+  <a href="https://github.com/ifcquery/ifcplusplus/tree/master/examples/IndustrialHall"><img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/IndustrialHall/IndustrialHall.png" width="100%" alt="Rendering: steel hall with offices and loading docks, the roof covering is hidden over the right part"></a>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/IndustrialHall/IndustrialHall_frame_corner.png" width="32%" alt="Rendering: frame corner with haunch, end plate and bolts">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/IndustrialHall/IndustrialHall_column_base.png" width="32%" alt="Rendering: column base with anchor bolts and the reinforcement of the foundation">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/IndustrialHall/IndustrialHall_docks.png" width="32%" alt="Rendering: three loading docks">
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ifcquery/ifcplusplus/2.7/examples/IndustrialHall/IndustrialHall_weld.png" width="66%" alt="Rendering: flange of a rafter at its end plate, without and with its welds">
+</p>
+<p align="center"><sub>Renderings of the model, drawn from the meshes that IFC++ creates from the file. Last row: a rafter at its end plate, without and with its welds.</sub></p>
+
 ![Inside a steel hall with frames, bracing and loading docks in Tectonica](images/industrial-hall.jpg)
 
-IFC4X3, ifcZIP, 2.4 MB (13 MB unpacked), 172,502 entities. **Loaded in 0.7 s**, 391 MB memory at most.
-A distribution hall of 120 m x 72 m with 22,633 products, among them 6,438 bolts and anchors and 4,832 welds. The roof covering is hidden in the picture. [Download](https://github.com/ifcquery/ifcplusplus/tree/master/examples/IndustrialHall)
+<p align="center"><sub>The same model in Tectonica, seen from inside, the roof covering is hidden</sub></p>
 
 ### Sixty5: a 343 MB architecture model
 
@@ -214,7 +262,7 @@ Questions and bug reports: [Issues](https://github.com/ifcquery/tectonica/issues
 - Viadotto Acerno, Holter Tower, LTU A-House, ARK NUS school building, S_Office Integrated Design and IFC bridge model 01: public test models in the [web-ifc repository](https://github.com/ThatOpen/engine_web-ifc/tree/main/tests/ifcfiles/public).
 - GlassShards, OfficeTower and IndustrialHall: [examples of IFC++](https://github.com/ifcquery/ifcplusplus/tree/master/examples), MIT license. Outlines of the neighbouring buildings in GlassShards: GeoSN, [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0).
 
-The pictures show these models as Tectonica displays them; the models were not changed. The split and merged S_Office files were made with Tectonica from the original model.
+The screenshots show these models as Tectonica displays them; the models were not changed. The renderings of GlassShards, OfficeTower and IndustrialHall are from the IFC++ repository. The split and merged S_Office files were made with Tectonica from the original model.
 
 ## License
 
