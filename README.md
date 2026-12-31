@@ -14,12 +14,13 @@ We want Tectonica to be the best IFC tool on the market, and [IFC++](https://git
 
 ## Download
 
-**[Releases](https://github.com/ifcquery/tectonica/releases)**: Windows, 64 bit.
+**[Releases](https://github.com/ifcquery/tectonica/releases)**: Windows and Linux, 64 bit.
 
-- `Tectonica-<version>-win64.msi`: installer, with an entry in the start menu.
+- `Tectonica-<version>-win64.msi`: installer, with an entry in the start menu and in "Open with". It asks for which file types Tectonica should be the default program.
 - `Tectonica-<version>-win64.zip`: unpack it anywhere and start `Tectonica.exe`, no installation and no administrator rights needed.
+- `Tectonica-<version>-linux-x64.AppImage`: one file for Linux. Make it executable (`chmod +x`) and start it, no installation and no administrator rights needed.
 
-Needed: Windows 10 or 11 (64 bit) and a graphics card with Direct3D 12.
+Needed: Windows 10 or 11 (64 bit) and a graphics card with Direct3D 12. On Linux: Ubuntu 22.04 or newer (or another distribution with glibc 2.35 or newer) and a graphics card with Vulkan.
 
 ## First steps
 
@@ -227,6 +228,7 @@ Second run of each model, so the file comes from the disk cache. Measured on 21 
 | ifcXML (`.ifcxml`), IFC2X3 and IFC4 | yes | yes, IFC4 |
 | glTF binary (`.glb`) | yes | yes |
 | VTK (`.vtk`, `.vtp`, `.vtu`, `.vts`, `.vti`, `.vtr`, `.vtm`, `.pvd`) | yes | `.vtp` |
+| DXF (`.dxf`): drawings and surfaces, also as 2D view | yes | |
 | OBJ, STL, PLY | yes | |
 | AVEVA RVM (`.rvm`) with attribute `.txt` | yes | |
 | DSTV NC (`.nc`, `.nc1`) | yes | |
@@ -252,6 +254,8 @@ For viewing and converting IFC models in the browser without installation, see [
 
 If you need a customised version, for example another file format, a check for your own rules, a connection to your systems or a version under your own name, contact us through info at ifcquery.com
 
+The source code of Tectonica is available under a paid agreement, as a basis for your own application.
+
 Questions and bug reports: [Issues](https://github.com/ifcquery/tectonica/issues).
 
 ## Models in the examples
@@ -266,6 +270,6 @@ The screenshots show these models as Tectonica displays them; the models were no
 
 ## License
 
-Tectonica is under the MIT license. The license, the list of software used by Tectonica (`THIRD_PARTY.md`) and the full license texts (folder `licenses`) are part of each download.
+Tectonica is free to use, for private and for commercial work. It may be passed on unchanged and free of charge, but not sold or included in other products without written permission. Versions 1.0.0 and 1.0.1 were published under the MIT license, which continues to apply to them. The license, the list of software used by Tectonica (`THIRD_PARTY.md`) and the full license texts (folder `licenses`) are part of each download.
 
 IFC is a standard of buildingSMART International. Names of other file formats and products are trademarks of their owners and are used only to describe which files can be read or written. Tectonica is not connected with or endorsed by these owners.
